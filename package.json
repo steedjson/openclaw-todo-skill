@@ -1,0 +1,32 @@
+{
+  "name": "openclaw-todo",
+  "version": "1.0.0",
+  "description": "OpenClaw TODO application - Task management with SQLite backend",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "clean": "rm -rf dist",
+    "prebuild": "npm run clean",
+    "install:openclaw": "node dist/adapter/installer.js"
+  },
+  "keywords": [
+    "openclaw",
+    "skill",
+    "todo",
+    "task-management",
+    "sqlite"
+  ],
+  "author": "OpenClaw",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "commander": "^12.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  }
+}
