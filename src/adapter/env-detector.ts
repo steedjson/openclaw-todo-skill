@@ -23,10 +23,20 @@ export interface OpenClawConfig {
 export function detectEnvironment(): OpenClawConfig {
   // Default paths
   const homeDir = os.homedir();
-  const defaultOpenClawPath = '/Users/changsailong/.nvm/versions/node/v25.6.1/lib/node_modules/openclaw';
   
-  // Try to detect OpenClaw path from environment or use default
-  const openclawPath = process.env.OPENCLAW_PATH || defaultOpenClawPath;
+  // Try to detect OpenClaw path from environment or npm global path
+  let openclawPath = process.env.OPENCLAW_PATH;
+  
+  if (!openclawPath) {
+    // Try to detect from npm global prefix
+    try {
+      const npmPrefix = require('child_process').execSync('npm prefix -g', { encoding: 'utf8' }).trim();
+      openclawPath = path.join(npmPrefix, 'lib/node_modules/openclaw');
+    } catch {
+      // Fallback to default
+      openclawPath = path.join(homeDir, '.nvm/versions/node/v25.6.1/lib/node_modules/openclaw');
+    }
+  }
   
   // Skill path relative to OpenClaw installation
   const skillPath = path.join(openclawPath, 'skills', 'todo');

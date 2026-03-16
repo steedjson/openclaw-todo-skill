@@ -17,14 +17,14 @@ A complete task management system for OpenClaw with SQLite backend, supporting t
 ### Automatic Installation
 
 ```bash
-cd /Users/changsailong/.nvm/versions/node/v25.6.1/lib/node_modules/openclaw/skills/todo
+cd <OPENCLAW_PATH>/skills/todo
 node install.js
 ```
 
 ### Manual Installation
 
 ```bash
-cd /Users/changsailong/.nvm/versions/node/v25.6.1/lib/node_modules/openclaw/skills/todo
+cd <OPENCLAW_PATH>/skills/todo
 npm install
 npm run build
 ```
@@ -41,7 +41,7 @@ The installation script will:
 To uninstall:
 
 ```bash
-cd /Users/changsailong/.nvm/versions/node/v25.6.1/lib/node_modules/openclaw/skills/todo
+cd <OPENCLAW_PATH>/skills/todo
 node uninstall.js
 ```
 

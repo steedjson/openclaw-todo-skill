@@ -14,7 +14,7 @@ TODO 应用已作为 OpenClaw Skill 安装：
 
 ```bash
 # 安装位置
-/Users/changsailong/.nvm/versions/node/v25.6.1/lib/node_modules/openclaw/skills/todo/
+<OPENCLAW_PATH>/skills/todo/
 
 # 数据库位置
 ~/.openclaw/todo.db

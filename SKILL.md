@@ -51,7 +51,7 @@ The skill automatically detects OpenClaw configuration and installs local depend
 ### Manual Installation
 
 ```bash
-cd /Users/changsailong/.nvm/versions/node/v25.6.1/lib/node_modules/openclaw/skills/todo
+cd <OPENCLAW_PATH>/skills/todo
 npm install
 npm run build
 ```
